@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: No GitHub account? Send feedback here
+    url: https://scrub.tobe.you/feedback
+    about: A short form. Nothing to sign up for.
+  - name: Download scrub
+    url: https://scrub.tobe.you
+    about: The latest stable build for Windows and Mac.

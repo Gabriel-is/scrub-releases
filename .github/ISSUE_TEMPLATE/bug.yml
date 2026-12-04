@@ -1,0 +1,44 @@
+name: Something's broken
+description: scrub crashed, froze, or did the wrong thing
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. The more exact you are, the faster it gets fixed.
+        No GitHub account? Use the form at https://scrub.tobe.you/feedback instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I make it happen?
+      description: Step by step, if you know. "Open a video, press F, then..."
+  - type: input
+    id: version
+    attributes:
+      label: scrub version
+      description: Settings > About, or the installer's file name.
+      placeholder: "0.46.0"
+  - type: dropdown
+    id: os
+    attributes:
+      label: Computer
+      options:
+        - Windows 11
+        - Windows 10
+        - Mac (Apple Silicon)
+        - Mac (Intel)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Screenshots help a lot. Drag them in here. Please don't post personal files or paths you'd rather keep private.
