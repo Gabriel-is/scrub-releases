@@ -1,14 +1,22 @@
 # scrub
 
-A free video player for Windows that lights up the room: smooth playback at your screen's full refresh rate, a backlight glow around the picture, video walls, exact-frame seek-bar previews, AI subtitles made on your own computer, and pixel pets.
+A free video player for Windows and Mac that lights up the room: smooth playback at your screen's full refresh rate, a backlight glow around the picture, video walls, exact-frame seek-bar previews, AI subtitles made on your own computer, and pixel pets.
 
-**Download:** grab the latest installer from [Releases](https://github.com/Gabriel-is/scrub-releases/releases/latest), or visit [tobe.you](https://tobe.you).
-
-macOS is coming soon.
+**Download:** grab the latest from [Releases](https://github.com/Gabriel-is/scrub-releases/releases/latest): the `windows-x64-setup.exe` for Windows, or the `macos-arm64.dmg` for Mac (from 0.44 on). Or visit [tobe.you](https://tobe.you).
 
 ## Installing on Windows
 
 scrub isn't code-signed yet, so Windows may show a blue "Windows protected your PC" box. Click **More info**, then **Run anyway**. It's a one-time step.
+
+## Installing on Mac
+
+For Macs with Apple silicon (M1 or newer) running macOS 15 or later.
+
+1. Open the `.dmg` and drag **scrub** onto **Applications**.
+2. scrub isn't signed with an Apple developer certificate yet, so the first time, **right-click** (or Control-click) scrub in Applications, choose **Open**, then **Open** again.
+3. If there's no Open button, click **Done**, go to **System Settings > Privacy & Security**, scroll down to the note about scrub, click **Open Anyway**, and confirm.
+
+You only need to do this once. To play YouTube and other web links, also install yt-dlp (`brew install yt-dlp`).
 
 ## Feedback
 
