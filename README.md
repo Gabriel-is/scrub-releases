@@ -2,7 +2,7 @@
 
 A free video player for Windows and Mac that lights up the room: smooth playback at your screen's full refresh rate, a backlight glow around the picture, video walls, exact-frame seek-bar previews, AI subtitles made on your own computer, and pixel pets.
 
-**Download:** grab the latest from [Releases](https://github.com/Gabriel-is/scrub-releases/releases/latest): the `windows-x64-setup.exe` for Windows, or the `macos-arm64.dmg` for Mac (from 0.44 on). Or visit [tobe.you](https://tobe.you).
+**Download:** grab the latest from [Releases](https://github.com/Gabriel-is/scrub-releases/releases/latest): the `windows-x64-setup.exe` for Windows, or a Mac `.dmg` (from 0.46 on: `macos-arm64` for Apple Silicon, and from 0.47 on `macos-universal`, which also runs on Intel Macs). Or visit [tobe.you](https://tobe.you).
 
 ## Installing on Windows
 
