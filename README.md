@@ -23,3 +23,5 @@ You only need to do this once. To play YouTube and other web links, also install
 Found a bug or have an idea? [Open an issue](https://github.com/Gabriel-is/scrub-releases/issues).
 
 This repository holds releases only. scrub's source code is not public.
+
+Each release also lists **Source code (zip)** and **(tar.gz)**. GitHub adds those links to every release automatically and they can't be removed. They contain only this repository (this README and the issue forms), not scrub's source.
