@@ -1,0 +1,29 @@
+# This repo is public and holds releases only; scrub's source is private.
+# GitHub zips this repo as "Source code (zip / tar.gz)" on every release, so
+# anything committed here ends up in those downloads. This check fails if a
+# file outside the allowlist shows up on any branch, tag or pull request.
+name: Releases only
+
+on:
+  push:
+    branches: ['**']
+    tags: ['**']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  allowlist:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Only the README and GitHub config may be committed
+        run: |
+          bad=$(git ls-files | grep -vE '^(README\.md|\.github/(ISSUE_TEMPLATE|workflows)/[^/]+\.ya?ml)$' || true)
+          if [ -n "$bad" ]; then
+            echo "::error::These files don't belong in the public releases repo (they would ship in every release's Source code zip):"
+            echo "$bad"
+            exit 1
+          fi
+          echo "OK: $(git ls-files | wc -l) files, all on the allowlist."
